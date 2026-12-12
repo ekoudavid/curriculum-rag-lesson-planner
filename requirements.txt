@@ -1,0 +1,9 @@
+chromadb
+sentence-transformers
+google-genai
+python-docx
+pypdf
+pandas
+streamlit>=1.45
+protobuf>=6.33.5,<7
+ipywidgets

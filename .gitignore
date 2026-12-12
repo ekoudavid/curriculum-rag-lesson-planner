@@ -1,0 +1,14 @@
+# Curriculum documents and anything built from them stay private
+curriculum/
+*.docx
+*.pdf
+chroma_db/
+
+# Secrets
+.env
+.streamlit/secrets.toml
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
